@@ -1,0 +1,32 @@
+export const championSchema = `
+    CREATE TABLE IF NOT EXISTS Champion (
+        ChampionID INTEGER PRIMARY KEY,
+        ChampionAssetID TEXT NOT NULL UNIQUE,
+        ChampionName TEXT NOT NULL,
+        ChampionTitle TEXT,
+        ChampionBlurb TEXT,
+        ResourceType TEXT,
+        ChampionImage TEXT,
+        Health REAL NOT NULL,
+        Mana REAL NOT NULL,
+        HealthRegen REAL NOT NULL,
+        ManaRegen REAL NOT NULL,
+        AD REAL NOT NULL,
+        Armor REAL NOT NULL,
+        MagicResist REAL NOT NULL,
+        AttackSpeed REAL NOT NULL,
+        AttackSpeedRatio REAL,
+        AttackRange REAL NOT NULL,
+        MovementSpeed REAL NOT NULL,
+        CritChance REAL NOT NULL,
+        HealthGrowth REAL NOT NULL,
+        ManaGrowth REAL NOT NULL,
+        HealthRegenGrowth REAL NOT NULL,
+        ManaRegenGrowth REAL NOT NULL,
+        ADGrowth REAL NOT NULL,
+        ArmorGrowth REAL NOT NULL,
+        MagicResistGrowth REAL NOT NULL,
+        AttackSpeedGrowth REAL NOT NULL,
+        CritChanceGrowth REAL NOT NULL
+    );
+`;

@@ -1,0 +1,1 @@
+export type ItemViewMode = "grid" | "list";

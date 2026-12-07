@@ -1,0 +1,30 @@
+export interface ChampionRecord {
+    ChampionID: number;
+    ChampionAssetID: string;
+    ChampionName: string;
+    ChampionTitle: string | null;
+    ChampionBlurb: string | null;
+    ResourceType: string | null;
+    ChampionImage: string | null;
+    Health: number;
+    Mana: number;
+    HealthRegen: number;
+    ManaRegen: number;
+    AD: number;
+    Armor: number;
+    MagicResist: number;
+    AttackSpeed: number;
+    AttackSpeedRatio: number | null;
+    AttackRange: number;
+    MovementSpeed: number;
+    CritChance: number;
+    HealthGrowth: number;
+    ManaGrowth: number;
+    HealthRegenGrowth: number;
+    ManaRegenGrowth: number;
+    ADGrowth: number;
+    ArmorGrowth: number;
+    MagicResistGrowth: number;
+    AttackSpeedGrowth: number;
+    CritChanceGrowth: number;
+}
